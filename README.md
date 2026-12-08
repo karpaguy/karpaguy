@@ -13,8 +13,6 @@ I'm particularly drawn to the intersection of **software development and design*
 
 ### 🔧 Currently exploring
 
-A personal chat application built around real-time communication with Socket.IO.
-
 A small project, but also a playground for experimenting with architecture, frontend interactions, and the little details that make an application feel right.
 
 ### 🌱 A little more about me
